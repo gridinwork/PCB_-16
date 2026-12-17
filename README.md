@@ -27,6 +27,7 @@
 | [TASK.md](TASK.md) | Что проверить и в каком виде ответить |
 | [docs/TZ.md](docs/TZ.md) | Техническое задание: как должны работать платы |
 | [docs/PERIPHERALS.md](docs/PERIPHERALS.md) | Вся внешняя периферия, разъёмы, контакты |
+| [CHANGELOG.md](CHANGELOG.md) | История изменений и текущее состояние |
 | [docs/DATASHEETS.md](docs/DATASHEETS.md) | Ссылки на даташиты |
 | [docs/FIXES_BEFORE_POWER_ON.md](docs/FIXES_BEFORE_POWER_ON.md) | Отчёт проверки: доработки, порядок первого включения, соответствие C1–C16, что купить |
 
